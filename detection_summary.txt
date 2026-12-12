@@ -1,0 +1,21 @@
+
+GUARDEX AI - TASK 2 DETECTION SUMMARY
+
+Total objects detected: 9
+Apples detected: 2
+Oranges detected: 7
+
+Method:
+HSV colour segmentation
+Morphological operations
+Watershed segmentation
+Contour-based object extraction
+Median Hue classification
+
+Input image: original_fruits.jpg
+Output image: guardex_task2_output.jpg
+Detection report: guardex_task2_detection_report.csv
+
+Note:
+These are the results of the implemented algorithm on the uploaded image.
+They are not a general model accuracy measurement.
